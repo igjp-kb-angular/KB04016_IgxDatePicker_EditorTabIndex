@@ -1,0 +1,7 @@
+<div class="date-picker-wrapper">
+    <igx-date-picker #firstFocus editorTabIndex="0" mode="dropdown"></igx-date-picker>
+
+    <igx-date-picker editorTabIndex="-1" mode="dropdown"></igx-date-picker>
+
+    <igx-date-picker editorTabIndex="0" mode="dropdown" (focusout)="focusOnFirst()"></igx-date-picker>
+</div>
