@@ -1,27 +1,27 @@
-# ignite_ui_angular_10.1
+# IgxDatePicker で tabindex を設定する
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.0.0.
+IgxDatePicker に `editorTabIndex` を設定して、Tab キーでフォーカスが当たる順番を制御するサンプルです。
+3 つの IgxDatePicker のうち、中段の IgxDatePicker には `editorTabIndex="-1"` を指定して、Tab キーによる移動でフォーカスが当たらないようにしています。
+最後の IgxDatePicker からフォーカスが外れたときは、先頭の IgxDatePicker の入力欄にフォーカスを戻しています。
 
-## Development server
+詳しい解説は、KB 記事「[IgxDatePicker で tabindex を設定する](https://kb.jp.infragistics.com/?p=4016)」を参照してください。
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+このサンプルは、作成時点 (Ignite UI for Angular 10.1) の版のまま保存してあります。
 
-## Code scaffolding
+## ポイント
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- [src/app/datepicker-sample-1/datepicker-sample-1.component.html](src/app/datepicker-sample-1/datepicker-sample-1.component.html): 3 つの `igx-date-picker` に `editorTabIndex` を指定しています。中段は `-1` です。
+- [src/app/datepicker-sample-1/datepicker-sample-1.component.ts](src/app/datepicker-sample-1/datepicker-sample-1.component.ts): 最後の IgxDatePicker の `focusout` で、先頭の IgxDatePicker の入力欄にフォーカスを戻しています。
 
-## Build
+## 実行方法
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-## Running unit tests
+```powershell
+npm ci
+npm start
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## ライセンス
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
